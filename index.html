@@ -75,6 +75,8 @@ input,textarea{width:100%;font:16px "Cormorant Garamond","Tiro Devanagari Hindi"
 .toast{position:fixed;z-index:60;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#2f2d18;color:#fff;border-radius:30px;padding:10px 18px;font:500 13px "Jost";opacity:0;transition:.4s;pointer-events:none;white-space:nowrap}.toast.show{opacity:1}
 .petal{position:fixed;top:-20px;width:9px;height:14px;border-radius:80% 0 80% 0;background:#d8588a;opacity:.8;z-index:30;pointer-events:none;animation:fall linear forwards}@keyframes fall{to{transform:translate(var(--dr),110vh) rotate(700deg)}}
 .rv{opacity:0;transform:translateY(24px);transition:1s}.rv.in{opacity:1;transform:none}
+/* Keep the Lovin family names visible even if the scroll animation does not initialise */
+#scr.rv{opacity:1;transform:none}#scr .paper{max-height:640px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
 </style>
 </head>
